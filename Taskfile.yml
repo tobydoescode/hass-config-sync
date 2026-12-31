@@ -2,6 +2,7 @@ version: '3'
 
 vars:
   IMAGE_NAME: ha-git-sync
+  # renovate: datasource=docker depName=ghcr.io/home-assistant/aarch64-base
   BASE_IMAGE: ghcr.io/home-assistant/aarch64-base:3.23
 
 tasks:

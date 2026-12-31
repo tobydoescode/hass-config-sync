@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>tobydoescode/renovate-config//presets/default#v0.3.1"]
+  "extends": ["github>tobydoescode/renovate-config//presets/default#v0.5.0"],
+  "packageRules": [
+    {
+      "description": "The Home Assistant base image is named once per architecture and in three files, and the Dockerfile repeats its tag as the Alpine version. Move them all in one PR.",
+      "matchPackageNames": ["ghcr.io/home-assistant/*-base"],
+      "groupName": "home assistant base image"
+    }
+  ]
 }
